@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=BBH+Sans+Hegarty&family=Bebas+Neue&display=swap');
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(0, 0, 0);
+    margin:0;
+
+}
+#encabezado-principal{
+    font-family: "Arimo", sans-serif;
+    background-color: rgb(145, 3, 137);
+    color:rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+}
+#encabezado-principal nav a{
+    margin: 10px;
+    text-decoration: none;
+}
+.seccion-uno{
+    background: rgb(170, 167, 167);
+    margin: 20px;
+    padding: 30px;
+    border-radius: 50px;
+    box-shadow: 0px 0px 10px rgb(26, 23, 23);
+}
+.tarjeta{
+    background-color: rgb(255, 237, 237);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 100px;
+}
+#formulario-contacto  input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+.btn-principal{
+    background-color: rgb(135, 213, 213);
+    color:white;
+    border: none;
+    padding: 10px;
+}
+#pie-pagina{
+    background: rgb(42, 42, 42);
+    color: beige;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
